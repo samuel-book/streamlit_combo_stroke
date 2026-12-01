@@ -6,7 +6,7 @@
 [subrepo]
 	remote = git@github.com:samuel-book/streamlit_stroke_treatment_ml.git
 	branch = main
-	commit = dfd2c9db32ef0900f0254b275b21e0b994094e1a
-	parent = 6e6d2f220fe6e74ec7191fb02ed779cc73728b85
+	commit = 3bc1e546a7be51b8e717e3c271e6281badcf243c
+	parent = b36dd071e76b41cc32ddd68daf17686d9b34ad7a
 	method = merge
 	cmdver = 0.4.5
